@@ -9,7 +9,7 @@ While the modularization enables architectural adaptations that are otherwise no
 
 The architecture of an individual shop (tenant) is depicted below. Hence, when mRUBiS runs multiple of such shops, such an architecture exists for each shop independently from the other shops and architectures.
 
-![Tenant Architecture](./figs/TenantArchitecture.png "Tenant Architecture")
+<a href="./figs/TenantArchitecture.png">![Tenant Architecture](./figs/TenantArchitecture.png "Tenant Architecture")</a>
 
 Legend: ![Component Syntax](./figs/ComponentSyntax.png "Component Syntax")
 
