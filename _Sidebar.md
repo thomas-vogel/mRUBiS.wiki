@@ -1,6 +1,8 @@
  * [Home](Home)
 
- * [Install mRUBiS](Install-mRUBiS)
+### Installation
+
+  * [Install mRUBiS](Install-mRUBiS)
 
 ### CompArch
 
@@ -22,6 +24,7 @@
  * [Validators](Validators)
 
 
-### Example Solutions
+### Solutions
 
- * [Example Solutions](Example-Solutions)
+  * [Example Solutions](Example-Solutions)
+  * [Evaluating  Solutions](Evaluating-Solutions)
