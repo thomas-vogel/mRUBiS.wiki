@@ -5,4 +5,4 @@ The wiki documents in detail the mRUBiS exemplar. Before starting to work with t
 ### CompArch
 
  * [CompArch Modeling Language](CompArch-Modeling-Language)
- * [CompArch Modeling Editor](CompArch-Modeling-Editor)
+ * [CompArch Modeling Editor](CompArch-Modeling-Editor) (only for Ubuntu)
