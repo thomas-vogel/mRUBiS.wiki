@@ -1,11 +1,13 @@
-# The CompArch Metamodel
+# The CompArch Modeling Language
 
-The metamodel of _CompArch_ (short for Component Architecture) is depicted in the following figure. It is used to model the architectures of software systems for multiple tenants, which run on the same platform.
+The _CompArch_ (short for Component Architecture) modeling language is defined by the metamodel depicted in the following figure. It is used to model the architectures of software systems for multiple tenants, which run on the same platform.
 An example for this setting is mRUBiS, which is a marketplace that hosts multiple shops where one shop belongs to a tenant.
 In such an example, all shops share the same component types but each shop has its own components (i.e., instances of component types) that can be individually configured, that is, each shop has its own sub-architecture isolated from the sub-architectures of the other shops (cf. multi-tenancy).
 Nevertheless, the CompArch metamodel allows describing systems where a tenant may run components of different types than another tenant.
 
 ![Comparch Metamodel](./figs/comparch.png "CompArch Metamodel")
+
+<a href="./figs/comparch.png">![Comparch Metamodel](./figs/comparch.png "CompArch Metamodel")</a>
 
 The metamodel contains the following elements that are structured into five groups:
 
