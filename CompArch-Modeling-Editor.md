@@ -19,9 +19,7 @@ Double-clicking on a component type, interface type, or tenant opens the corresp
 
 If there are issues annotated to a tenant architecture, the corresponding tenant is displayed red in the Overview Diagram.
 
-<a href="./figs/OverviewDiagram.png">
-![Overview Diagram](./figs/OverviewDiagram.png "Overview Diagram")
-</a>
+<a href="./figs/OverviewDiagram.png">![Overview Diagram](./figs/OverviewDiagram.png "Overview Diagram")</a>
 
 ## Interface Type Diagram
 Using this diagram, an interface type created in the Overview Diagram is specified in detail, that is, by specifying its methods. Thus, method specifications are added and removed from interface types here. For each interface type ,there is one Interface Type Diagram.
@@ -50,9 +48,7 @@ Besides the components with their required interfaces, provided interfaces, and 
 
 The following screenshot shows the Tenant Architecture Diagram with an annotated Issue of type `CF1` (critical failure 1) to the `Authentication Service` component as well as occurring exceptions thrown by the provided interface of the `Inventory Service` component.
 
-<a href="./figs/TenantArchitectureDiagram+RuntimeElements.png">
-![Tenant Architecture Diagram with Runtime Level Elements](./figs/TenantArchitectureDiagram+RuntimeElements.png "Tenant Architecture Diagram with Runtime Level Elements")
-</a>
+<a href="./figs/TenantArchitectureDiagram+RuntimeElements.png">![Tenant Architecture Diagram with Runtime Level Elements](./figs/TenantArchitectureDiagram+RuntimeElements.png "Tenant Architecture Diagram with Runtime Level Elements")</a>
 
 The following screenshot shows the Tenant Architecture Diagram that includes performance data of architectural elements.
 
