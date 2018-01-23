@@ -1,5 +1,5 @@
  * [Home](Home)
- 
+
  ### CompArch
 
   * [CompArch Modeling Language](CompArch-Modeling-Language)
@@ -14,7 +14,7 @@
 
  ### Simulator
 
-  * [Simulator Use](Simulator-Use)
+  * [Using-the-Simulator](Using-the-Simulator)
   * [Simulation Scenario](Simulation-Scenario)
   * [Utility Function](Utility-Function)
   * [Validators](Validators)

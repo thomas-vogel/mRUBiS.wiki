@@ -16,7 +16,7 @@ The wiki documents in detail the mRUBiS exemplar. Before starting to work with t
 
 ### Simulator
 
- * [Simulator Use](Simulator-Use)
+ * [Using-the-Simulator](Using-the-Simulator)
  * [Simulation Scenario](Simulation-Scenario)
  * [Utility Function](Utility-Function)
  * [Validators](Validators)

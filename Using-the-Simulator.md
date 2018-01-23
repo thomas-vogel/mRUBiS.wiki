@@ -1,4 +1,4 @@
-# Using the Simulator
+
 The following code snippet illustrates the use of the simulator.
 
 ```java
