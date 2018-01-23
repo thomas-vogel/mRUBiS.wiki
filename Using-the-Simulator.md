@@ -1,5 +1,7 @@
 
 The following code snippet illustrates the use of the simulator.
+See also the [example solutions](Example-Solutions) we provide for the self-healing and self-optimization cases of mRUBiS, which use the simulator in the very same fashion.
+
 
 ```java
 // Load the CompArch model; Architecture is the root element of the model.
