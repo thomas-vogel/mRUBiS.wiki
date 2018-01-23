@@ -1,4 +1,4 @@
-# Example Solutions
+
 We provide example solutions of adaptation engines for self-healing and self-optimizing mRUBiS. These solutions can be obtained as Eclipse examples.
 
 In Eclipse: File > New > Example. This opens the following dialog where the examples can be obtained as Eclipse projects.

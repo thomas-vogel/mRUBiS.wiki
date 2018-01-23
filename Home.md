@@ -2,6 +2,8 @@
 
 The wiki documents in detail the mRUBiS exemplar. Before starting to work with the exemplar, we recommend that you get familiar with the CompArch language to describe the architectural runtime model and the mRUBiS system. Both are the prerequisites of using the mRUBiS exemplar.
 
+ * [Install-mRUBiS](Install-mRUBiS)
+
 ### CompArch
 
  * [CompArch Modeling Language](CompArch-Modeling-Language)
@@ -16,7 +18,7 @@ The wiki documents in detail the mRUBiS exemplar. Before starting to work with t
 
 ### Simulator
 
- * [Using-the-Simulator](Using-the-Simulator)
+ * [Using the Simulator](Using-the-Simulator)
  * [Simulation Scenario](Simulation-Scenario)
  * [Utility Function](Utility-Function)
  * [Validators](Validators)
