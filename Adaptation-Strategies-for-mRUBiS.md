@@ -1,4 +1,4 @@
-# Adaptation Strategies
+
 We currently conceive the following adaptation strategies for self-healing and self-optimization. The strategies must follow the life cycle of a component as defined by the CompArch metamodel.
 
 ## Self-Healing Adaptation Strategies
