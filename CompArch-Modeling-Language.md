@@ -5,8 +5,6 @@ An example for this setting is mRUBiS, which is a marketplace that hosts multipl
 In such an example, all shops share the same component types but each shop has its own components (i.e., instances of component types) that can be individually configured, that is, each shop has its own sub-architecture isolated from the sub-architectures of the other shops (cf. multi-tenancy).
 Nevertheless, the CompArch metamodel allows describing systems where a tenant may run components of different types than another tenant.
 
-![Comparch Metamodel](./figs/comparch.png "CompArch Metamodel")
-
 <a href="./figs/comparch.png">![Comparch Metamodel](./figs/comparch.png "CompArch Metamodel")</a>
 
 The metamodel contains the following elements that are structured into five groups:
