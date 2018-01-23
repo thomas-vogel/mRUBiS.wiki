@@ -1,6 +1,6 @@
  * [Home](Home)
- 
- * [Install-mRUBiS](Install-mRUBiS)
+
+ * [Install mRUBiS](Install-mRUBiS)
 
 ### CompArch
 
