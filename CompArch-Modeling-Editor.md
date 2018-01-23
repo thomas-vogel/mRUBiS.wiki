@@ -1,3 +1,4 @@
+
 For the CompArch metamodel we defined a graphical notation and realized a corresponding modeling editor. The notation and editor can be used to create, edit, and visualize CompArch models.
 The notation is inspired by the notation for software architectures proposed by Kramer and Magee (Jeff Kramer and Jeff Magee. 2007. Self-Managed Systems: an Architectural Challenge. In 2007 Future of Software Engineering (FOSE'07). IEEE, 259-268. [(Paper)](http://dx.doi.org/10.1109/FOSE.2007.19).
 The editor is based on [Eclipse Sirius](http://www.eclipse.org/sirius/) and thus it is running in the Eclipse IDE.
