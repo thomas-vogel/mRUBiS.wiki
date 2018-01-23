@@ -8,8 +8,6 @@ To install the mRUBiS exemplar, use the following update site URL
 |-------------------------------------------------|
 |<div style="margin-left: 25%; margin-bottom: 25px; margin-top: 25px;"><a  href="https://thomas-vogel.github.io/mRUBiS/">https://thomas-vogel.github.io/mRUBiS/</a></div>|
 
-<div style="margin-left: 25%; margin-bottom: 25px; margin-top: 25px;"><a  href="https://thomas-vogel.github.io/mRUBiS/">https://thomas-vogel.github.io/mRUBiS/</a></div>
-
 in Eclipse (Help > Install New Software):
 
 <img src="./figs/mRUBiS-UpdateSite.png" alt="mRUBiS" style="float: left; width: 80%; margin-top: 1em; margin-left: 10%; margin-right: 1em;"/>
