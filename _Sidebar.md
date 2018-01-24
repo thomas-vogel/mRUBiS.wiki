@@ -33,6 +33,7 @@
 
  * [Extending the Exemplar](Extending-the-Exemplar)
 
-### Javadoc
+### Technical Details
 
- * [Java Documentation of the Exemplar](https://thomas-vogel.github.io/mRUBiS/javadoc/index.html) (external website) 
+ * [Java Documentation of the Exemplar](https://thomas-vogel.github.io/mRUBiS/javadoc/index.html) (external website)
+ * [Implementation Architecture and Repository Structure of the Exemplar](Implementation-Architecture)
