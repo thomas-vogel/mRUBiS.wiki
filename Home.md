@@ -34,3 +34,7 @@ The wiki documents in detail the mRUBiS exemplar. Before starting to work with t
 ### Extending the Exemplar
 
  * [Extending the Exemplar](Extending-the-Exemplar)
+
+### Javadoc
+
+ * [Java Documentation of the Exemplar](https://thomas-vogel.github.io/mRUBiS/javadoc/index.html) (external website)
