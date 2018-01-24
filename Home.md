@@ -29,4 +29,8 @@ The wiki documents in detail the mRUBiS exemplar. Before starting to work with t
 ### Solutions
 
  * [Example Solutions](Example-Solutions)
- * [Evaluating  Solutions](Evaluating-Solutions)
+ * [Evaluating Solutions](Evaluating-Solutions)
+
+### Extending the Exemplar
+
+ * [Extending the Exemplar](Extending-the-Exemplar)

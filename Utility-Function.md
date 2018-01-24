@@ -1,5 +1,5 @@
 
-To evaluate self-adaptation we consider among others the utility of mRUBiS. For this purpose, a utility function is required that computes the utility of mRUBiS based on the CompArch model of mRUBiS.
+To [evaluate solutions for self-adaptation](Evaluating-Solutions), we consider among others the utility of the mRUBiS system. For this purpose, a utility function is required that computes the utility of a system based on the architectural CompArch model of this system. Thus, the utility of mRUBiS is computed based on the CompArch model of mRUBiS.
 
 We provide two utility functions, one for the self-healing case and one for the self-optimization case, which are described below. Besides these two functions, developers can provide their own utility function by implementing the interface `de.mdelab.simulator.UtilityFunction`.
 
