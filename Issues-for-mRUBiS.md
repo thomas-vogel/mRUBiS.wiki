@@ -1,13 +1,13 @@
 
-For the mRUBiS example, we defined four issues to be addressed by self-healing and three issues to be addressed by self-optimization.
+For the mRUBiS example, we defined four types of issues to be addressed by self-healing and three types of issues to be addressed by self-optimization.
 
-Additionally, developers may define individual issues by providing injectors, that is, implementations of the interface `de.mdelab.simulator.Injector<T>`.
-The type parameter `T` refers to the architectural element of a CompArch model, to which the issue will be injected. For instance, if we consider a component crash as an issue, then the architectural element is the `Component`. Thus, an injector requires a target to which an issue will be injected and a behavior that actually injects the issue to the target.
+Additionally, developers may define individual issue types by providing injectors, that is, implementations of the interface `de.mdelab.simulator.Injector<T>`.
+The type parameter `T` refers to the type of the architectural element of a CompArch model, to which the issue will be injected. For instance, if we consider a component crash as an issue type, then the architectural element type is the `Component`. Thus, an injector requires a target type to which an issue type will be injected and a behavior that actually injects the issue to the target.
 
-In the following, we describe the issues and the potential [adaptation strategies](Adaptation-Strategies-for-mRUBiS) to address these issues.
+In the following, we describe the issue types and the potential [adaptation strategies](Adaptation-Strategies-for-mRUBiS) to address them.
 
-## Issues for the Self-Healing Case
-Each issue is a critical failure (CF) of the architecture, which should be handled by self-healing. The four issues or critical failures we defined for the self-healing case are as follows:
+## Issue Types for the Self-Healing Case
+Each issue type is a critical failure (CF) of the architecture, which should be handled by self-healing. The four issue types or critical failures we defined for the self-healing case are as follows:
 
 ### CF1: Component Crash
 A `STARTED` `Component` has crashed and therefore, its life cycle state (see `Component.state`) has been set to `UNKNOWN`.
@@ -48,8 +48,8 @@ A `Connector` between two `STARTED` `Components` has crashed and therefore been 
 * Suitable strategies: AS5
 
 
-## Issues for the Self-Optimization Case
-Each issue is a performance issue (PI) of the architecture, which should be handled by self-optimization. The four personalized issues we defined for the self-optimization case are as follows:
+## Issue Types for the Self-Optimization Case
+Each issue type is a performance issue (PI) of the architecture, which should be handled by self-optimization. The four performance issues we defined for the self-optimization case are as follows:
 
 ### PI1: Non-Optimal Ordering of Filter Components
 Changes the performance of a filter `Component` so that this component is not located any more at its optimal position in the pipe of filter components.
