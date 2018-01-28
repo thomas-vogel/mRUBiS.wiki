@@ -7,14 +7,14 @@ Nevertheless, the CompArch metamodel allows describing systems where a tenant ma
 
 The metamodel contains the following elements that are structured into five groups:
 
- 1. Generic Elements
+ 1. General Elements
  2. Type Level Elements
  3. Deployment Level Elements
  4. Runtime Level Elements
  5. Annotation Elements
 
-## Generic Elements
-There are two generic elements that are colored gray in the figure of the metamodel.
+## General Elements
+There are two general elements that are colored gray in the figure of the metamodel.
 
 ### `ArchitecturalElement`
 Abstract super class for all model elements that describe an architecture. The `uid` is a unique identifier of the element. Each architectural element can be assigned a `criticality` that defines the how critical is the element for the operation of the architecture.
