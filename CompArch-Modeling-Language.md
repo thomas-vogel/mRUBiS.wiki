@@ -60,6 +60,8 @@ Subclass of `ArchitecturalElement`.
 
 A `Tenant` describes the architecture of a software system running on the platform. Each tenant has an arbitrary `name` and it contains the `Components` that constitute this software architecture.
 
+In other words, each tenant groups the components that comprise the tenant's sub-system in a multi-tenant system (platform). If the modeled system is only an individual system, we consider it as a multi-tenant system with one tenant.
+
 ### `Component`
 Subclass of `ArchitecturalElement`.
 
@@ -136,7 +138,7 @@ The component state primarily belongs to the runtime level since changes of the 
 
 
 ## Annotation Elements
-Annotation elements are intended to be used by adaptation engines and feedback loops to perform self-adaptation. The usage of these elements is optional. Essentially, these elements represents working data of an adaptation engine or feedback loop as annotations to elements of the architecture.
+Annotation elements are intended to be used by adaptation engines and feedback loops to perform self-adaptation. The usage of these elements is optional. Essentially, these elements capture knowledge created by an adaptation engine or feedback loop (e.g., analysis results or adaptation plans) as annotations to elements of the architecture.
 Annotation elements are colored yellow in the figure of the metamodel.
 
 ### `Annotations`
@@ -149,7 +151,7 @@ Abstract super class for each annotation to the architecture. It defines the `na
 ### `WorkingData`
 Subclass of `Annotation`.
 
-An annotation to capture working data of an adaptation engine or feedback loop. Besides the attributes inherited from `Annotation`, it allows to store a `value` and a `unit` for the value. A working data annotation points to an arbitrary number of `ArchitecturalElements` via `ConcernedElements`.
+An annotation to capture metric working data of an adaptation engine or feedback loop. Besides the attributes inherited from `Annotation`, it allows to store a `value` and a `unit` for the value. A working data annotation points to an arbitrary number of `ArchitecturalElements` via `ConcernedElements`.
 
 ### `ConcernedElement`
 Subclass of `Annotation`.
@@ -165,7 +167,7 @@ An `Issue` element points to at least one `ArchitecturalElement` via `Impact` el
 ### `Impact`
 Subclass of `Annotation`.
 
-An `Impact` elements connects an `Issue` element to an `ArchitecturalElement`, that is, the issue impacts the connected architectural element. The semantics of this connection can be specified through the attributes of the `Impact` inherited from the abstract `Annotation` class.
+An `Impact` element connects an `Issue` element to an `ArchitecturalElement`, that is, the issue impacts the connected architectural element. The semantics of this connection can be specified through the attributes of the `Impact` inherited from the abstract `Annotation` class.
 
 ### `AdaptationStrategy`
 Subclass of `Annotation`.
@@ -175,4 +177,4 @@ An annotation to describe a planned adaptation to handle an issue. Thus, an `Ada
 ### `InputParameter`
 Subclass of `Annotation`.
 
-An `InputParameter` elements connects an `AdaptationStrategy` element to an `ArchitecturalElement`, that is, the strategy has the connected architectural element as an input parameter. The semantics of this connection can be specified through the attributes of the `InputParameter` inherited from the abstract `Annotation` class.
+An `InputParameter` element connects an `AdaptationStrategy` element to an `ArchitecturalElement`, that is, the strategy has the connected architectural element as an input parameter. The semantics of this connection can be specified through the attributes of the `InputParameter` inherited from the abstract `Annotation` class.
