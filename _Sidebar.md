@@ -8,6 +8,7 @@
 
  * [CompArch Modeling Language](CompArch-Modeling-Language)
  * [CompArch Modeling Editor](CompArch-Modeling-Editor)
+ * [CompArch Change Events](CompArch-Change-Events)
 
 ### mRUBiS System
 
