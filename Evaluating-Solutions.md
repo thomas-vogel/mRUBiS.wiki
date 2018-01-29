@@ -11,6 +11,10 @@ The utility of the managed system is computed over the time of the simulation us
 
 Each drop in the utility is caused by issues that are injected by the simulator into the CompArch model. Each increase of the utility is achieved by self-adaptation that addresses the issues. In this case, the feedback loop was able to address all injected issues.
 
+In contrast the following chart shows a case in which the feedback loop was not able to address all injected issues. Consequently, the utility is decreasing in various steps, in this specific case three steps since three issues could not be resolved.
+
+![Utility Step Chart with Decreasing Utility](./figs/EvalUtility2.png)
+
 Differences between solutions are that some solutions...
  * might not be able to address all issues. In this case, the drop of the utility caused by the issue cannot be compensated by a self-adaptation.
  * might perform a self-adaptation faster than another solution. In this case, the increase of the utility is achieved earlier.
