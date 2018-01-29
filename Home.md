@@ -17,14 +17,16 @@ The wiki documents in detail the mRUBiS exemplar. Before starting to work with t
  * [mRUBiS System Description and Goals](mRUBiS-System-Description-and-Goals)
  * [Issues for mRUBiS](Issues-for-mRUBiS)
  * [Adaptation Strategies for mRUBiS](Adaptation-Strategies-for-mRUBiS)
+ * [Validators for mRUBiS](Validators-for-mRUBiS)
+ * [Utility Function for mRUBiS](Utility-Function-for-mRUBiS)
  * [Generate CompArch Model for mRUBiS](Generate-CompArch-Model-for-mRUBiS)
 
 ### Simulator
 
  * [Using the Simulator](Using-the-Simulator)
  * [Simulation Scenario](Simulation-Scenario)
+ * [Generic Validators](Validators)
  * [Utility Function](Utility-Function)
- * [Validators](Validators)
 
 
 ### Solutions

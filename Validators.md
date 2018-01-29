@@ -1,6 +1,7 @@
 
-The mRUBiS exemplar provides the following validators to validate the CompArch model after a self-adaptation. Additionally, developers may provide their individual validators by implementing the interface `de.mdelab.simulator.Validator`.
-There exists generic validators that are independent of the system such as mRUBiS that is modeled in CompArch, and that are specific to mRUBiS.
+The exemplar provides the following generic validators to validate the CompArch model after a self-adaptation. These validators are independent of the adaptable software system such as mRUBiS (mRUBiS-specific validators can be found [here](Validators-for-mRUBiS)). 
+Additionally, developers may provide their individual validators by implementing the interface `de.mdelab.simulator.Validator`.
+
 
 ## Generic Validators
 

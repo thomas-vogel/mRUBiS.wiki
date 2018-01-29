@@ -40,8 +40,8 @@ There is no injector for this CF since it is realized by a combination of CF1 an
 
 * Suitable strategies: AS1, AS2, AS3, AS4
 
-### CF5: Connector Crash/Destruction
-A `Connector` between two `STARTED` `Components` has crashed and therefore been removed from the architecture. As a consequence, required interfaces are not connected.
+### CF5: Connector Loss/Crash
+A `Connector` between two `STARTED` `Components` has been lost and therefore been removed from the architecture. As a consequence, required interfaces are not connected.
 
 * Injector: `de.mdelab.simulator.mrubis.injectors.CF5_Injector`
 * Target: `Connector` to be removed.
