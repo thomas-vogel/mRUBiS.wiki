@@ -52,13 +52,18 @@ The following screenshot shows the Tenant Architecture Diagram that includes per
 ## Technical Details about the CompArch Modeling editor
 
 ### Models and Diagrams
-A CompArch model is stored in a file with the ending `.comparch`. This file only contains the contents of the model. For such a model, a _Sirius Representations File_ can be created using the Eclipse new file dialog. This representations file contains the diagrams for the model stored in the `.comparch` file. A representations file has the ending `.aird`. Both files, the `.comparch` and the `.aird` files, are synchronized by the editor. For instance, when changing the diagram beyond layouting elements, the underlying model is changed as well.
+A CompArch model is stored in a file with the ending `.comparch`. This file only contains the contents of the model. For such a model, a _Sirius Representations File_ can be created using the Eclipse new file dialog (File > New (> Other...) > Representations file). This representations file references a `.comparch` file that stores the model. It then contains the diagrams for the referenced model (`.comparch` file). A representations file has the ending `.aird`. Both files, the `.comparch` and the `.aird` files, are synchronized by the editor. For instance, when changing the diagram beyond layouting elements, the underlying model is changed as well.
 
 <a href="./figs/Model+Representations-Files.png">![Model and Representations Files](./figs/Model+Representations-Files.png "Model and Representations Files")</a>
 
 ### Modeling Perspective
 When using the CompArch Modeling Editor, it is recommended to use the _Modeling_ perspective in Eclipse.
 In Eclipse use Window > Perspective > Open Perspective. Then select _Modeling_.
+
+It allows opening the `.aird` file in the _Model Explorer_ with a double click to navigate to the diagrams (see figure below). A diagram is opened with a double click. We recommend opening the `OverviewDiagram` first since it supports navigating to the other diagrams (i.e., the Component Type Diagrams, Interface Type Diagrams, and Tenant Architecture Diagrams).  
+
+<a href="./figs/Model+Representations-Files+.png">![Model and Representations Files](./figs/Model+Representations-Files+.png "Model and Representations Files")</a>
+
 
 ### Properties View
 When using the CompArch Modeling Editor, open the _Properties_ view in Eclipse as this view shows additional information about the model, particularly about the selected model element. For instance, the attribute values of an element can be seen and edited.
