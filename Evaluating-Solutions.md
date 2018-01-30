@@ -1,33 +1,35 @@
 
-To evaluate solutions for self-adaptation, we consider the [utility of the managed system](Utility-Function) such as mRUBiS and the execution time of the adaptation engine (feedback loop) to perform self-adaptation that addresses the issues injected into the CompArch model.
+To evaluate solutions for self-adaptation, we consider the achieved [utility for the adaptable software](Utility-Function) and the execution time of the solution to perform self-adaptation resolving the issues injected into the CompArch model. Thus, developers can evaluate the effectiveness (in terms of the achieved utility for the adaptable software) and efficiency (in terms of execution time) of their self-adaptation solutions.
 
-After a simulation has finished, `simulator.showResults();` can be invoked so that the simulator stores the simulation results into the folder `results` of the Eclipse project.
-The results comprise the utility of the managed system and the execution time of the feedback loop.
+Moreover, by increasing the size of the architecture (and thus, the size of the CompArch model) and the number of issues injected per simulation round, the scalability of adaptation engines can be evaluated with respect to effectiveness and efficiency. For this purpose, we provide a generator for mRUBiS architectures with user-defined numbers of shops/tenants to obtain various sizes of the CompArch model.
 
-## Utility of the Managed System
-The utility of the managed system is computed over the time of the simulation using the given [utility function](Utility-Function) and presented by a step chart. The raw data is also provided as a csv file.
+After a simulation has finished, `simulator.showResults();` can be invoked so that the simulator stores the simulation results into the folder `results` of the Eclipse project (refresh the folder in Eclipse after the simulation to see the created files containing the results).
+The results comprise the utility of the adaptable software and the execution time of the feedback loop.
+
+## Utility of the Aadaptable Software
+The utility of the adaptable software is computed and measured over the time of the simulation using the given [utility function](Utility-Function) and presented by a step chart. The raw data is also provided in a csv file.
 
 ![Utility Step Chart](./figs/EvalUtility.png)
 
-Each drop in the utility is caused by issues that are injected by the simulator into the CompArch model. Each increase of the utility is achieved by self-adaptation that addresses the issues. In this case, the feedback loop was able to address all injected issues.
+Each drop in the utility is caused by issues that are injected by the simulator into the CompArch model. Each increase of the utility is achieved by self-adaptation that successfully resolves the issues. In this case, the self-adaptation was able to address all injected issues.
 
-In contrast the following chart shows a case in which the feedback loop was not able to address all injected issues. Consequently, the utility is decreasing in various steps, in this specific case three steps since three issues could not be resolved.
+In contrast the following chart shows a case in which the self-adaptation was not able to address all injected issues. Consequently, the utility is decreasing in various steps, in this specific case three steps since three issues could not be resolved.
 
 ![Utility Step Chart with Decreasing Utility](./figs/EvalUtility2.png)
 
-Differences between solutions are that some solutions...
+Differences between self-adaptation solutions are that some solutions...
  * might not be able to address all issues. In this case, the drop of the utility caused by the issue cannot be compensated by a self-adaptation.
  * might perform a self-adaptation faster than another solution. In this case, the increase of the utility is achieved earlier.
  * might perform a "better" self-adaptation than another solution. For instance, when replacing a faulty component (i.e., one that is affected by an issue) of type `A` with a component of type `B` that is more reliable than `A`, instead of replacing it with a new instance of `A`, then the increase of the utility achieved by self-adaptation can be larger due to the better reliability of the replacing component. In this case, the increase of the utility can be larger for one self-adaptation option than for another option.
 
 Therefore, the _reward_ as the utility over time should be considered as well when evaluating different self-adaptation solutions.
 
-## Execution Time of the Feedback Loop
-The execution time of the feedback is monitored for each simulation round, thus for each run of the feedback loop, and presented as a chart. The raw data is also provided as a csv file.
+## Execution Time of the Self-Adaptation
+The execution time of the self-adaptation is monitored for each simulation round, thus for each run of the adaptation engine's feedback loop, and presented as a chart. The raw data is also provided in a csv file.
 
 ![Execution Time Chart](./figs/EvalExecutionTime.png)
 
-The first run of the feedback loop typically takes more time than the other runs due to (Java) initialization costs for the feedback loop.
+The first run of the feedback loop typically takes more time than the other runs due to (Java) initialization costs.
 
 ## Logging Report
 Finally, the simulator logs information to a file (see `Simulator.log` in the `results` folder) and optionally to the console. After each simulation round, a report is logged. An example is shown below.
