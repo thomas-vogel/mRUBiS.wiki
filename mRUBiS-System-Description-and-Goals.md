@@ -1,9 +1,10 @@
 
-mRUBiS is an internet marketplace on which users sell or auction products. Technically, it is derived from [RUBiS](http://rubis.ow2.org), which is a case study and benchmark to evaluate the performance of application design patterns and application servers. Moreover, RUBiS has become a popular case study for self-adaptive systems managing performance (cf. Patikirikorala et al. "A Systematic Survey on the Design of Self-adaptive Software Systems Using Control Engineering Approaches." In: SEAMS'12. IEEE, pp. 33-42 [(Paper)](http://doi.org/10.1109/SEAMS.2012.6224389).
+mRUBiS is an internet marketplace on which users sell or auction items. It is derived from [RUBiS](http://rubis.ow2.org), which is a case study and benchmark to evaluate the performance of application design patterns and application servers and which has become a popular case study to evaluate control theoretic adaptation (cf. Patikirikorala et al. "A Systematic Survey on the Design of Self-adaptive Software Systems Using Control Engineering Approaches." In: SEAMS'12. IEEE, pp. 33-42 [(Paper)](http://doi.org/10.1109/SEAMS.2012.6224389).
 
-Since RUBiS is a monolithic system that runs only a single shop, we added new functionalities and modularized the shop to 18 components, and we extended RUBiS to a marketplace that hosts multiple shops where each shop consists of these 18 components and belongs to a tenant.
-All shops share the same component types but each shop has its own components (i.e., instances of component types) that can be individually configured, that is, each shop has its own (sub-)architecture isolated from the (sub-)architectures of the other shops (cf. multi-tenancy). We call such (sub-)architectures _tenant architectures_.
-While the modularization enables architectural adaptations that are otherwise not possible with the monolithic RUBiS, the multi-tenancy setting enables scaling up the system and thus the architectural model.
+Since RUBiS is monolithic and just runs one shop, we added new functionalities (e.g., the pipe of filters), _modularized_ the shop to 18 components, and extended it to a marketplace that hosts arbitrarily many shops. Each of these shops consists of the 18 components and belongs to a tenant (see figure below).
+All shops share the same component types but each shop has its own, individually configured components (i.e., instances of component types)  Thus, the architecture of each shop is isolated from the architectures of the other shops (cf. _multi-tenancy_). We call such isolated architectures _tenant architectures_.
+While the modularization enables architectural adaptations that are otherwise not possible with the monolithic RUBiS, the multi-tenancy setting enables scaling up the system and thus the architecture of mRUBiS.
+
 
 ## Tenant Architecture
 
