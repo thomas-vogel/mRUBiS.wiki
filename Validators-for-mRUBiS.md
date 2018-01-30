@@ -1,5 +1,5 @@
 
-Besides the generic [Validators](Validators), the exemplar provides the following validators to validate the mRUBiS architecture described by a CompArch model after a self-adaptation. These validators are specific to mRUBiS.
+Besides the generic [validators](Validators), the exemplar provides the following validators for the mRUBiS architecture described by a CompArch model. These validators are specific to mRUBiS.
 
 Additionally, developers may provide their individual validators by implementing the interface `de.mdelab.simulator.Validator`.
 
@@ -40,7 +40,7 @@ Validates for each `Tenant` architecture the ordering of filter `Components` in 
 An issue is raised for each filter component that is not well located in the pipe with respect to its neighboring filter components.
 
 ### `MRubisAvgResponseTimeValidator`
-Validates for each `Tenant` architecture the average response time for the personalized item search, that is, for the method "getPersonalizedItems(java.lang.String,java.lang.String)" of the interface "de.hpi.sam.rubis.itemmgmt.BrowseCategoriesService" based on the corresponding {@link PerformanceStats} elements. Ideally, the average response time should be around a response time goal and between a lower and an upper boundary.
+Validates for each `Tenant` architecture the average response time for the personalized item search, that is, for the method "getPersonalizedItems(java.lang.String,java.lang.String)" of the interface "de.hpi.sam.rubis.itemmgmt.BrowseCategoriesService" based on the corresponding `PerformanceStats` elements. Ideally, the average response time should be around a response time goal and between a lower and an upper boundary.
 
 An issue is raise either when the average response time is above the upper  boundary and the pipe contains more than one filter, or when the average  response time is below the lower boundary and the pipe does not use all available filters (i.e., unused filters could be added to the pipe).
 
