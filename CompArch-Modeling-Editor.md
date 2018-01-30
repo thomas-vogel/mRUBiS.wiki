@@ -60,7 +60,7 @@ A CompArch model is stored in a file with the ending `.comparch`. This file only
 When using the CompArch Modeling Editor, it is recommended to use the _Modeling_ perspective in Eclipse.
 In Eclipse use Window > Perspective > Open Perspective. Then select _Modeling_.
 
-It allows opening the `.aird` file in the _Model Explorer_ with a double click to navigate to the diagrams (see figure below). A diagram is opened with a double click. We recommend opening the `OverviewDiagram` first since it supports navigating to the other diagrams (i.e., the Component Type Diagrams, Interface Type Diagrams, and Tenant Architecture Diagrams).  
+It allows opening the `.aird` file in the _Model Explorer_ with a double click to navigate to the diagrams (see figure below). A diagram is opened with a double click. We recommend opening the `OverviewDiagram` first since it supports navigating to the other diagrams (i.e., the Component Type Diagrams, Interface Type Diagrams, and Tenant Architecture Diagrams) by double clicks (see previous description of the Overview Diagram).  
 
 <a href="./figs/Model+Representations-Files+.png">![Model and Representations Files](./figs/Model+Representations-Files+.png "Model and Representations Files")</a>
 
