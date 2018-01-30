@@ -1,7 +1,7 @@
 
 To evaluate solutions for self-adaptation, we consider the achieved [utility for the adaptable software](Utility-Function) and the execution time of the solution to perform self-adaptation resolving the issues injected into the CompArch model. Thus, developers can evaluate the effectiveness (in terms of the achieved utility for the adaptable software) and efficiency (in terms of execution time) of their self-adaptation solutions.
 
-Moreover, by increasing the size of the architecture (and thus, the size of the CompArch model) and the number of issues injected per simulation round, the scalability of adaptation engines can be evaluated with respect to effectiveness and efficiency. For this purpose, we provide a generator for mRUBiS architectures with user-defined numbers of shops/tenants to obtain various sizes of the CompArch model.
+Moreover, by increasing the size of the architecture (and thus, the size of the CompArch model) and the number of issues injected per simulation round, the scalability of adaptation engines can be evaluated with respect to effectiveness and efficiency. For this purpose, we provide a [generator for mRUBiS architectures with user-defined numbers of shops/tenants to obtain various sizes of the CompArch model](Generate-CompArch-Model-for-mRUBiS).
 
 After a simulation has finished, `simulator.showResults();` can be invoked so that the simulator stores the simulation results into the folder `results` of the Eclipse project (refresh the folder in Eclipse after the simulation to see the created files containing the results).
 The results comprise the utility of the adaptable software and the execution time of the feedback loop.
