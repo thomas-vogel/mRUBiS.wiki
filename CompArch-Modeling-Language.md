@@ -1,17 +1,19 @@
-The _CompArch_ (short for Component Architecture) modeling language is defined by the metamodel depicted in the following figure. It is used to model the architectures of software systems for multiple tenants, which run on the same platform.
-An example for this setting is mRUBiS, which is a marketplace that hosts multiple shops where one shop belongs to a tenant.
-In such an example, all shops share the same component types but each shop has its own components (i.e., instances of component types) that can be individually configured, that is, each shop has its own sub-architecture isolated from the sub-architectures of the other shops (cf. multi-tenancy).
-Nevertheless, the CompArch metamodel allows describing systems where a tenant may run components of different types than another tenant.
+
+The _CompArch_ (short for Component Architecture) modeling language is defined by the metamodel depicted in the following figure. It is used to model the architectures of individual or multi-tenant software systems.
+
+An example for a multi-tenant system is mRUBiS, which is a marketplace that hosts multiple shops where each shop belongs to a tenant and has its own architecture.
+In such an example, all shops share the same component types but each shop has its own components (i.e., instances of component types) that can be individually configured, that is, each shop has its own architecture isolated from the architectures of the other shops (cf. multi-tenancy).
+Nevertheless, the CompArch metamodel allows describing software systems where a tenant may run components of different types than other tenants as well as just a single individual software system that we consider as a multi-tenant system with one tenant.
 
 <a href="./figs/comparch.png">![Comparch Metamodel](./figs/comparch.png "CompArch Metamodel")</a>
 
 The metamodel contains the following elements that are structured into five groups:
 
  1. General Elements
- 2. Type Level Elements
- 3. Deployment Level Elements
- 4. Runtime Level Elements
- 5. Annotation Elements
+ 2. Type Level
+ 3. Deployment Level
+ 4. Runtime Level
+ 5. Annotations
 
 ## General Elements
 There are two general elements that are colored gray in the figure of the metamodel.
@@ -25,7 +27,7 @@ Subclass of `ArchitecturalElement`.
 The architecture of the overall platform with an arbitrary `name`. It is the root element of the model and contains all `ComponentTypes` and `InterfaceTypes` as well as the `Tenant` architectural description.
 
 
-## Type Level Elements
+## Type Level
 This level describes artifacts resulting from the development phase (such as .class and .jar files), for example, a component type (a .jar file) can be instantiated and deployed multiple times.
 The type level elements are colored blue in the figure of the metamodel.
 
@@ -51,7 +53,7 @@ Subclass of `ArchitecturalElement`.
 Specification of individual methods as part of an `InterfaceType`. The `signature` refers to the signature of the method.
 
 
-## Deployment Level Elements
+## Deployment Level
 This level describes a specific architecture of a tenant's software system, that is, components that are configured and deployed. Configuration of a component includes setting values for its parameters and connecting its required interfaces to provided interfaces of other components.
 The deployment level elements are colored green in the figure of the metamodel.
 
@@ -111,7 +113,7 @@ Subclass of `ArchitecturalElement`.
 A connector wires a `RequiredInterface` to a `ProvidedInterface`. For each wired `RequiredInterface`, there exists a connector. Multiple connectors can be wired to the same `ProvidedInterface`. A `RequiredInterface` and a `ProvidedInterface` that are wired by a connector must have the same `InterfaceType`. A connector has an optional `name`.
 
 
-## Runtime Level Elements
+## Runtime Level
 This level describes runtime concepts that are not modeled before the run time but that are observed in the running system by monitoring and then reflected in the model via sensors.
 
 ### `Exception`
@@ -137,7 +139,7 @@ A monitored property can optionally refer to further architectural elements (see
 The component state primarily belongs to the runtime level since changes of the life cycle states of components can be monitored and reflected in the model. If the life cycle state of a `Component` changes, the value of the attribute `state` of the affected `Component` is updated.  
 
 
-## Annotation Elements
+## Annotations
 Annotation elements are intended to be used by adaptation engines and feedback loops to perform self-adaptation. The usage of these elements is optional. Essentially, these elements capture knowledge created by an adaptation engine or feedback loop (e.g., analysis results or adaptation plans) as annotations to elements of the architecture.
 Annotation elements are colored yellow in the figure of the metamodel.
 
