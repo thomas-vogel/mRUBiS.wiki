@@ -1,5 +1,5 @@
 
-We currently conceive the following adaptation strategies for self-healing and self-optimization. The strategies must follow the life cycle of a component as defined by the CompArch metamodel.
+We currently conceive the following adaptation strategies for self-healing and self-optimization. The strategies must follow the life cycle of a component as defined by the [CompArch metamodel](CompArch-Modeling-Language).
 
 ## Self-Healing Adaptation Strategies
 

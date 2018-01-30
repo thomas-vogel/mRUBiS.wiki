@@ -1,5 +1,5 @@
 
-For the mRUBiS example, we defined four types of issues to be addressed by self-healing and three types of issues to be addressed by self-optimization.
+For the mRUBiS example, we defined four types of issues to be addressed by self-healing and three types of issues to be addressed by self-optimization. The definition of the issue types is based on the [CompArch metamodel](CompArch-Modeling-Language).
 
 Additionally, developers may define individual issue types by providing injectors, that is, implementations of the interface `de.mdelab.simulator.Injector<T>`.
 The type parameter `T` refers to the type of the architectural element of a CompArch model, to which the issue will be injected. For instance, if we consider a component crash as an issue type, then the architectural element type is the `Component`. Thus, an injector requires a target type to which an issue type will be injected and a behavior that actually injects the issue to the target.
