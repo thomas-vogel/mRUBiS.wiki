@@ -1,15 +1,15 @@
 
-For the CompArch metamodel we defined a graphical notation and realized a corresponding modeling editor. The notation and editor can be used to create, edit, and visualize CompArch models.
-The notation is inspired by the notation for software architectures proposed by Kramer and Magee (Jeff Kramer and Jeff Magee. 2007. Self-Managed Systems: an Architectural Challenge. In 2007 Future of Software Engineering (FOSE'07). IEEE, 259-268. [(Paper)](http://dx.doi.org/10.1109/FOSE.2007.19).
-The editor is based on [Eclipse Sirius](http://www.eclipse.org/sirius/) and thus it is running in the Eclipse IDE.
+For the CompArch metamodel, we defined a notation and realized a corresponding graphical modeling editor. The notation and editor can be used to create, edit, and visualize CompArch models.
+The notation is inspired by the notation for software architectures proposed by Kramer and Magee (J. Kramer and J. Magee. 2007. Self-Managed Systems: an Architectural Challenge. In Future of Software Engineering (FOSE). IEEE, 259-268. [(Paper)](http://dx.doi.org/10.1109/FOSE.2007.19).
+The editor is based on [Eclipse Sirius](http://www.eclipse.org/sirius/) and running in the Eclipse IDE.
 
-The visual modeling languages comprises four types of diagrams:
+The notation comprises four types of diagrams:
  1. Overview Diagram
  2. Interface Type Diagram
  3. Component Type Diagram
  4. Tenant Architecture Diagram
 
-Please note the technical details of the modeling editor at the end of the page.
+**Please note the technical details of the modeling editor at the end of the page.**
 
 ## Overview Diagram
 This diagram provides an overview of the whole CompArch model, that is, the interface types, component types, and tenant architectures.
