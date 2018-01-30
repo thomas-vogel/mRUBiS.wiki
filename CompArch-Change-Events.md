@@ -5,9 +5,9 @@ We defined and implemented several types of _change events_ that notify about ch
 
 [Using the simulator](Using-the-Simulator), the tracking of change events is enabled or disabled when creating an instance of the simulator. If tracking is enabled, the simulator tracks changes of the CompArch model and provides corresponding change events.
 
-Feedback loops can access these change events by invoking `getChangeEventsQueues()` on the simulator. For each change event type, there is an individual queue. Feedback loops can process the events that are of interest to drive the self-adaptation process. In this context, a feedback loop is responsible for clearing the queues in each simulation round or removing those events that have been processed and should not been kept in the queues for the next simulation round. Typically, change events are only read and not modified by a feedback loop as they are used for driving the self-adaptation process.
+Adaptation engines can access these change events by invoking `getChangeEventsQueues()` on the simulator. For each change event type, there is an individual queue. Adaptation engines can process the events that are of interest to drive the self-adaptation process. In this context, the adaptation engine is responsible for clearing the queues in each simulation round or removing those events that have been processed and should not been kept in the queues for the next simulation round. Typically, change events are only read and not modified by an adaptation engine as they are used for driving the self-adaptation process.
 
-For detailed information of how to use change events in a feedback loop, have a look at the [example solutions](Example-Solutions) for self-healing and self-optimizing mRUBiS. The solutions contain two feedback loops that use change events to drive the self-adaptation process.
+For detailed information of how to use change events in an adaptation engine, have a look at the [example solutions](Example-Solutions) for self-healing and self-optimizing mRUBiS. The solutions contain two feedback loops that use change events to drive the self-adaptation process.
 
 
 ## Types of Change Events
