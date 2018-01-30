@@ -31,7 +31,7 @@ The wiki documents in detail the mRUBiS exemplar. Before starting to work with t
 
 ### Solutions
 
- * [Example Solutions](Example-Solutions)
+ * [Example Solutions for self-healing and self-optimizing mRUBiS](Example-Solutions)
  * [Evaluating Solutions](Evaluating-Solutions)
 
 ### Extending the Exemplar
