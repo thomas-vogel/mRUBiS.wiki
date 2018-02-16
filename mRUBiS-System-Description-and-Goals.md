@@ -34,7 +34,7 @@ The ordering of filter components in the pipe is determined by the performance o
 ## Architecture with Multiple Tenants
 When mRUBiS runs multiple (`n`) shops, a tenant architecture exists for each shop independently from the other shops and architectures. This is illustrated by the following figure.
 
-<img src="./figs/TenantArchitecture++.png" alt="Multi-Tenant Architecture" style="width: 50%;"/>
+![Multi-Tenant Architecture](./figs/MultiTenantArchitecture.png "Multi-Tenant Architecture")
 
 ## Goals
 The company running mRUBiS aims for high sales volumes by achieving customer satisfaction and encouraging customers to additional purchases. Therefore, the system should be highly available and the response times should be low or at least acceptable. To reach these properties, self-adaptation should be employed to automatically repair failures (i.e., self-healing or self-repair by detecting, diagnosing, and recovering from disruptions) and improve performance (i.e., self-optimization by reconfiguring the system).
