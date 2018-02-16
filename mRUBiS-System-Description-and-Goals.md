@@ -31,6 +31,11 @@ The ordering of the filter components in a pipe does not influence the quality o
 
 The ordering of filter components in the pipe is determined by the performance of each filter component in terms of the fraction of filtered items with respect to all items received (_selection rate_) and the _local computation time_ for filtering the items (For both metrics, we consider the moving average to address outliers). Thus, filters that perform well, that is, they filter many items in a short amount of time, are located toward the front of the pipe while filters that perform worse are located toward the end of the pipe. Thus, a criterion for ordering the filter components in the pipe is the fraction of the selection rate divided by the local computation time. A filter component with a higher fraction performs better than a filter component with a lower fraction so that the former is located before the latter in the pipe. The rationale is that filter components that perform well should process more items (i.e., they should do more work) than filter components that perform worse.
 
+## Architecture with Multiple Tenants
+When mRUBiS runs multiple (`n`) shops, a tenant architecture exists for each shop independently from the other shops and architectures. This is illustrated by the following figure.
+
+<img src="./figs/TenantArchitecture++.png" alt="Multi-Tenant Architecture" style="width: 50%;"/>
+
 ## Goals
 The company running mRUBiS aims for high sales volumes by achieving customer satisfaction and encouraging customers to additional purchases. Therefore, the system should be highly available and the response times should be low or at least acceptable. To reach these properties, self-adaptation should be employed to automatically repair failures (i.e., self-healing or self-repair by detecting, diagnosing, and recovering from disruptions) and improve performance (i.e., self-optimization by reconfiguring the system).
 For instance, to mitigate faulty components, they can be restarted, redeployed, or replaced with alternatives.
